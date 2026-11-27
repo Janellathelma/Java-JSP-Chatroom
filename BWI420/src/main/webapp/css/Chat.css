@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+body {
+    background-color: violet;
+}
+.avatarIcon {
+    width: 48px;
+    margin-right: 16px;
+}
+.avatarListe {
+    display: flex;
+    align-items: center;
+     
+}
+
+.avatarBereich {
+    display: flex;
+    align-items: center;
+}
+
+.avatarBereich img {
+    width: 96px;
+    margin-left: 15px;
+}
+
+.chatBox {
+
+    width: 55%;
+    background-color: white;
+    border: 
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.alarm {
+    color: red;
+}
